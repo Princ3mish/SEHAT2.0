@@ -1,0 +1,18 @@
+CBC Report - Sample
+
+Patient Name: John Doe
+Date: 2024-01-15
+
+HEMATOLOGY REPORT
+
+Hemoglobin: 14.2 g/dL
+Hematocrit: 42.1 %
+White Blood Cells: 7.8 ×10³/μL
+Platelets: 285 ×10³/μL
+Red Blood Cells: 4.8 ×10⁶/μL
+
+Reference Ranges:
+Hemoglobin: 13.5-17.5 g/dL (Male)
+Hematocrit: 41-53% (Male)
+WBC: 4.5-11.0 ×10³/μL
+Platelets: 150-450 ×10³/μL

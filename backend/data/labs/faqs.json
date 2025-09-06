@@ -1,0 +1,28 @@
+{
+  "faqs": [
+    {
+      "question": "Why is my reference range different from what I expected?",
+      "answer": "Reference ranges can vary based on age, gender, laboratory methods, and geographic location. Your healthcare provider will interpret results in the context of your individual health profile."
+    },
+    {
+      "question": "What does 'flag' mean in my test results?",
+      "answer": "Flags indicate if your result is above (High), below (Low), or within (Normal) the expected reference range. These help identify potential health concerns that may need medical attention."
+    },
+    {
+      "question": "How often should I get lab tests done?",
+      "answer": "The frequency of lab tests depends on your age, health conditions, and risk factors. Your doctor will recommend appropriate testing intervals based on your individual health needs."
+    },
+    {
+      "question": "Can lab results change over time?",
+      "answer": "Yes, lab results can fluctuate due to factors like diet, exercise, medications, hydration, and time of day. Multiple tests over time provide a better picture of your health trends."
+    },
+    {
+      "question": "What should I do if my results are abnormal?",
+      "answer": "If you have abnormal results, consult your healthcare provider. They will explain what the results mean for your health and recommend next steps, which may include additional testing or treatment."
+    },
+    {
+      "question": "How accurate are these lab test interpretations?",
+      "answer": "This tool provides educational information based on standard medical guidelines. However, only qualified healthcare professionals can provide personalized medical advice and diagnosis."
+    }
+  ]
+}

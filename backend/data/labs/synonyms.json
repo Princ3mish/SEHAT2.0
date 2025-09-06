@@ -1,0 +1,22 @@
+{
+  "test_synonyms": {
+    "Hemoglobin": ["Hb", "HGB", "Hemoglobin", "Haemoglobin"],
+    "Hematocrit": ["HCT", "Hct", "PCV", "Packed Cell Volume"],
+    "White Blood Cells": ["WBC", "Leukocytes", "White Cell Count"],
+    "Platelets": ["PLT", "Thrombocytes", "Platelet Count"],
+    "Total Cholesterol": ["Cholesterol", "TC", "Total Chol"],
+    "LDL Cholesterol": ["LDL", "LDL-C", "Bad Cholesterol"],
+    "HDL Cholesterol": ["HDL", "HDL-C", "Good Cholesterol"],
+    "Triglycerides": ["TG", "Triglyceride", "Trig"],
+    "Glucose": ["Blood Sugar", "Fasting Glucose", "Random Glucose"],
+    "Creatinine": ["Creat", "Serum Creatinine"],
+    "BUN": ["Blood Urea Nitrogen", "Urea", "BUN"]
+  },
+  "unit_synonyms": {
+    "g/dL": ["g/dl", "gm/dl", "gm/dL"],
+    "mg/dL": ["mg/dl", "mgdL"],
+    "%": ["percent", "percentage"],
+    "×10³/μL": ["10^3/uL", "K/uL", "thou/uL"],
+    "×10⁶/μL": ["10^6/uL", "M/uL", "mil/uL"]
+  }
+}

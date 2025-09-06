@@ -1,0 +1,18 @@
+LIPID PROFILE - Sample Report
+
+Patient: Jane Smith
+Date: 2024-01-20
+
+LIPID PANEL RESULTS
+
+Total Cholesterol: 185 mg/dL
+LDL Cholesterol: 110 mg/dL
+HDL Cholesterol: 45 mg/dL
+Triglycerides: 140 mg/dL
+VLDL: 28 mg/dL
+
+Reference Ranges:
+Total Cholesterol: < 200 mg/dL (Desirable)
+LDL Cholesterol: < 100 mg/dL (Optimal)
+HDL Cholesterol: ≥ 40 mg/dL (Male)
+Triglycerides: < 150 mg/dL (Normal)

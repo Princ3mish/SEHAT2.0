@@ -1,0 +1,172 @@
+{
+  "trimesters": [
+    {
+      "name": "First Trimester",
+      "weeks": "Weeks 1-12",
+      "description": "The foundation of your baby's development",
+      "color": "from-pink-100 to-pink-200",
+      "milestones": [
+        {
+          "week": 4,
+          "title": "Heartbeat Begins",
+          "description": "Your baby's heart starts beating around week 4-5",
+          "icon": "❤️",
+          "tips": [
+            "Take prenatal vitamins with folic acid",
+            "Avoid alcohol and smoking",
+            "Schedule your first prenatal appointment"
+          ]
+        },
+        {
+          "week": 6,
+          "title": "Brain Development",
+          "description": "Major organs and brain begin to form",
+          "icon": "🧠",
+          "tips": [
+            "Eat a balanced diet rich in nutrients",
+            "Stay hydrated throughout the day",
+            "Get plenty of rest and manage stress"
+          ]
+        },
+        {
+          "week": 8,
+          "title": "Baby's Movements",
+          "description": "Your baby can now make small movements",
+          "icon": "👶",
+          "tips": [
+            "Continue taking prenatal vitamins",
+            "Practice gentle prenatal yoga",
+            "Track your symptoms and share with your doctor"
+          ]
+        },
+        {
+          "week": 12,
+          "title": "First Trimester Complete",
+          "description": "Congratulations! You've completed the first trimester",
+          "icon": "🎉",
+          "tips": [
+            "Schedule anatomy scan around week 18-20",
+            "Continue healthy eating habits",
+            "Prepare for second trimester energy boost"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Trimester",
+      "weeks": "Weeks 13-26",
+      "description": "Often called the 'honeymoon period' of pregnancy",
+      "color": "from-teal-100 to-teal-200",
+      "milestones": [
+        {
+          "week": 16,
+          "title": "Baby Can Hear",
+          "description": "Your baby's ears are developed and can hear sounds",
+          "icon": "👂",
+          "tips": [
+            "Talk and sing to your baby",
+            "Play soft music near your belly",
+            "Consider starting a baby journal"
+          ]
+        },
+        {
+          "week": 20,
+          "title": "Anatomy Scan",
+          "description": "Detailed ultrasound to check baby's development",
+          "icon": "📊",
+          "tips": [
+            "Prepare questions for your ultrasound",
+            "Bring partner or support person",
+            "Take photos of the ultrasound"
+          ]
+        },
+        {
+          "week": 24,
+          "title": "Lungs Developing",
+          "description": "Baby's lungs are maturing rapidly",
+          "icon": "🫁",
+          "tips": [
+            "Monitor for signs of preterm labor",
+            "Continue regular prenatal checkups",
+            "Practice breathing exercises"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Third Trimester",
+      "weeks": "Weeks 27-40",
+      "description": "Final preparations for baby's arrival",
+      "color": "from-purple-100 to-purple-200",
+      "milestones": [
+        {
+          "week": 28,
+          "title": "Viability Milestone",
+          "description": "Baby is now considered viable outside the womb",
+          "icon": "🌟",
+          "tips": [
+            "Prepare your birth plan",
+            "Pack your hospital bag",
+            "Arrange for help after birth"
+          ]
+        },
+        {
+          "week": 32,
+          "title": "Baby's Brain Growth",
+          "description": "Rapid brain development continues",
+          "icon": "🧠",
+          "tips": [
+            "Read books or play music for baby",
+            "Practice relaxation techniques",
+            "Monitor baby's movements daily"
+          ]
+        },
+        {
+          "week": 36,
+          "title": "Full Term",
+          "description": "Baby is now considered full term",
+          "icon": "🎯",
+          "tips": [
+            "Be prepared for labor signs",
+            "Have emergency contacts ready",
+            "Rest as much as possible"
+          ]
+        },
+        {
+          "week": 40,
+          "title": "Due Date",
+          "description": "Your estimated due date has arrived!",
+          "icon": "🎂",
+          "tips": [
+            "Stay in close contact with your healthcare provider",
+            "Be ready for labor at any time",
+            "Focus on self-care and rest"
+          ]
+        }
+      ]
+    }
+  ],
+  "weeklyTips": {
+    "nutrition": [
+      "Eat a variety of colorful fruits and vegetables",
+      "Include protein-rich foods in every meal",
+      "Stay hydrated with at least 8-10 glasses of water daily",
+      "Take prenatal vitamins as prescribed",
+      "Limit caffeine intake to 200mg per day"
+    ],
+    "exercise": [
+      "Walk for 30 minutes most days of the week",
+      "Practice prenatal yoga or stretching",
+      "Try swimming or water aerobics",
+      "Focus on pelvic floor exercises (Kegels)",
+      "Avoid high-impact activities and contact sports"
+    ],
+    "selfCare": [
+      "Get 7-9 hours of sleep per night",
+      "Practice stress-reduction techniques",
+      "Take short naps when needed",
+      "Stay connected with loved ones",
+      "Celebrate small milestones and achievements"
+    ]
+  }
+}

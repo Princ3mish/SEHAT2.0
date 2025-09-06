@@ -1,0 +1,22 @@
+{
+  "Hemoglobin": {
+    "high": "Elevated hemoglobin may indicate dehydration, lung disease, or polycythemia. Consult your doctor for proper evaluation.",
+    "low": "Low hemoglobin suggests anemia, blood loss, or nutritional deficiencies. Iron-rich foods and supplements may help.",
+    "normal": "Your hemoglobin levels are within the normal range, indicating good oxygen-carrying capacity in your blood."
+  },
+  "White Blood Cells": {
+    "high": "Elevated WBC count may indicate infection, inflammation, or stress. Monitor symptoms and consult healthcare provider.",
+    "low": "Low WBC count increases infection risk. Practice good hygiene and avoid sick contacts.",
+    "normal": "Your white blood cell count is normal, supporting good immune function."
+  },
+  "Total Cholesterol": {
+    "high": "High cholesterol increases cardiovascular risk. Consider dietary changes, exercise, and consult your doctor.",
+    "low": "Low cholesterol is generally not concerning unless very low. Continue healthy lifestyle.",
+    "normal": "Your cholesterol levels are in a healthy range. Maintain current healthy habits."
+  },
+  "Glucose": {
+    "high": "Elevated glucose may indicate prediabetes or diabetes. Monitor blood sugar and consult healthcare provider.",
+    "low": "Low blood sugar can cause symptoms like shakiness. Ensure regular meals and monitor levels.",
+    "normal": "Your glucose levels are within normal range, indicating good blood sugar control."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "cbc": {
+    "Hemoglobin": {
+      "male": { "min": 13.5, "max": 17.5, "unit": "g/dL" },
+      "female": { "min": 12.0, "max": 15.5, "unit": "g/dL" },
+      "children": { "min": 11.0, "max": 16.0, "unit": "g/dL" }
+    },
+    "Hematocrit": {
+      "male": { "min": 41, "max": 53, "unit": "%" },
+      "female": { "min": 36, "max": 46, "unit": "%" },
+      "children": { "min": 32, "max": 44, "unit": "%" }
+    },
+    "White Blood Cells": {
+      "all": { "min": 4.5, "max": 11.0, "unit": "×10³/μL" }
+    },
+    "Platelets": {
+      "all": { "min": 150, "max": 450, "unit": "×10³/μL" }
+    }
+  },
+  "lipid_panel": {
+    "Total Cholesterol": {
+      "all": { "min": 0, "max": 200, "unit": "mg/dL", "optimal": "< 200" }
+    },
+    "LDL Cholesterol": {
+      "all": { "min": 0, "max": 100, "unit": "mg/dL", "optimal": "< 100" }
+    },
+    "HDL Cholesterol": {
+      "male": { "min": 40, "max": 1000, "unit": "mg/dL", "optimal": "≥ 40" },
+      "female": { "min": 50, "max": 1000, "unit": "mg/dL", "optimal": "≥ 50" }
+    },
+    "Triglycerides": {
+      "all": { "min": 0, "max": 150, "unit": "mg/dL", "optimal": "< 150" }
+    }
+  },
+  "metabolic_panel": {
+    "Glucose": {
+      "all": { "min": 70, "max": 100, "unit": "mg/dL" }
+    },
+    "Creatinine": {
+      "male": { "min": 0.7, "max": 1.3, "unit": "mg/dL" },
+      "female": { "min": 0.6, "max": 1.1, "unit": "mg/dL" }
+    },
+    "BUN": {
+      "all": { "min": 7, "max": 20, "unit": "mg/dL" }
+    }
+  }
+}

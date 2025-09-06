@@ -1,0 +1,405 @@
+{
+  "schedule": [
+    {
+      "age": "Birth",
+      "weeks": 0,
+      "vaccines": [
+        {
+          "name": "BCG",
+          "fullName": "Bacillus Calmette-Guérin",
+          "description": "Protects against tuberculosis",
+          "icmr": true,
+          "who": true,
+          "route": "Intradermal",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "Hepatitis B",
+          "fullName": "Hepatitis B Vaccine",
+          "description": "Protects against Hepatitis B virus",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "OPV",
+          "fullName": "Oral Polio Vaccine",
+          "description": "Protects against polio",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 1,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "6 weeks",
+      "weeks": 6,
+      "vaccines": [
+        {
+          "name": "DTP",
+          "fullName": "Diphtheria, Tetanus, Pertussis",
+          "description": "Protects against diphtheria, tetanus, and pertussis",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "IPV",
+          "fullName": "Inactivated Polio Vaccine",
+          "description": "Protects against polio",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "Hepatitis B",
+          "fullName": "Hepatitis B Vaccine",
+          "description": "Second dose of Hepatitis B vaccine",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "Hib",
+          "fullName": "Haemophilus influenzae type b",
+          "description": "Protects against bacterial meningitis and pneumonia",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "Rotavirus",
+          "fullName": "Rotavirus Vaccine",
+          "description": "Protects against severe diarrhea",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "PCV",
+          "fullName": "Pneumococcal Conjugate Vaccine",
+          "description": "Protects against pneumococcal disease",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "10 weeks",
+      "weeks": 10,
+      "vaccines": [
+        {
+          "name": "DTP",
+          "fullName": "Diphtheria, Tetanus, Pertussis",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "IPV",
+          "fullName": "Inactivated Polio Vaccine",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "Hib",
+          "fullName": "Haemophilus influenzae type b",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "Rotavirus",
+          "fullName": "Rotavirus Vaccine",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "PCV",
+          "fullName": "Pneumococcal Conjugate Vaccine",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "14 weeks",
+      "weeks": 14,
+      "vaccines": [
+        {
+          "name": "DTP",
+          "fullName": "Diphtheria, Tetanus, Pertussis",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 3,
+          "completed": false
+        },
+        {
+          "name": "IPV",
+          "fullName": "Inactivated Polio Vaccine",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 3,
+          "completed": false
+        },
+        {
+          "name": "Hib",
+          "fullName": "Haemophilus influenzae type b",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 3,
+          "completed": false
+        },
+        {
+          "name": "Rotavirus",
+          "fullName": "Rotavirus Vaccine",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 3,
+          "completed": false
+        },
+        {
+          "name": "PCV",
+          "fullName": "Pneumococcal Conjugate Vaccine",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 3,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "6 months",
+      "weeks": 26,
+      "vaccines": [
+        {
+          "name": "OPV",
+          "fullName": "Oral Polio Vaccine",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "Hepatitis B",
+          "fullName": "Hepatitis B Vaccine",
+          "description": "Third dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 3,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "9 months",
+      "weeks": 39,
+      "vaccines": [
+        {
+          "name": "OPV",
+          "fullName": "Oral Polio Vaccine",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 3,
+          "completed": false
+        },
+        {
+          "name": "Measles",
+          "fullName": "Measles Vaccine",
+          "description": "Protects against measles",
+          "icmr": true,
+          "who": true,
+          "route": "Subcutaneous",
+          "doses": 1,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "12 months",
+      "weeks": 52,
+      "vaccines": [
+        {
+          "name": "Hepatitis A",
+          "fullName": "Hepatitis A Vaccine",
+          "description": "Protects against Hepatitis A",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "Chickenpox",
+          "fullName": "Varicella Vaccine",
+          "description": "Protects against chickenpox",
+          "icmr": false,
+          "who": false,
+          "route": "Subcutaneous",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "PCV Booster",
+          "fullName": "Pneumococcal Conjugate Vaccine",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 4,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "15 months",
+      "weeks": 65,
+      "vaccines": [
+        {
+          "name": "MMR",
+          "fullName": "Measles, Mumps, Rubella",
+          "description": "Protects against measles, mumps, and rubella",
+          "icmr": true,
+          "who": true,
+          "route": "Subcutaneous",
+          "doses": 1,
+          "completed": false
+        },
+        {
+          "name": "DTP Booster",
+          "fullName": "Diphtheria, Tetanus, Pertussis",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 4,
+          "completed": false
+        },
+        {
+          "name": "Hib Booster",
+          "fullName": "Haemophilus influenzae type b",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 4,
+          "completed": false
+        },
+        {
+          "name": "OPV Booster",
+          "fullName": "Oral Polio Vaccine",
+          "description": "Booster dose",
+          "icmr": true,
+          "who": true,
+          "route": "Oral",
+          "doses": 4,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "18 months",
+      "weeks": 78,
+      "vaccines": [
+        {
+          "name": "Hepatitis A",
+          "fullName": "Hepatitis A Vaccine",
+          "description": "Second dose",
+          "icmr": true,
+          "who": true,
+          "route": "Intramuscular",
+          "doses": 2,
+          "completed": false
+        },
+        {
+          "name": "Chickenpox",
+          "fullName": "Varicella Vaccine",
+          "description": "Second dose",
+          "icmr": false,
+          "who": false,
+          "route": "Subcutaneous",
+          "doses": 2,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "age": "2 years",
+      "weeks": 104,
+      "vaccines": [
+        {
+          "name": "Typhoid",
+          "fullName": "Typhoid Vaccine",
+          "description": "Protects against typhoid fever",
+          "icmr": true,
+          "who": false,
+          "route": "Oral",
+          "doses": 1,
+          "completed": false
+        }
+      ]
+    }
+  ],
+  "reminderSettings": {
+    "advanceNotice": 7,
+    "overdueGrace": 14,
+    "notificationTypes": ["email", "push", "sms"]
+  },
+  "guidelines": {
+    "icmr": "Indian Council of Medical Research recommendations",
+    "who": "World Health Organization recommendations",
+    "catchUp": "Children can catch up on missed vaccines at any age",
+    "spacing": "Maintain minimum intervals between doses as recommended"
+  }
+}

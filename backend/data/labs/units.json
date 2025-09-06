@@ -1,0 +1,23 @@
+{
+  "standard_units": {
+    "Hemoglobin": "g/dL",
+    "Hematocrit": "%",
+    "White Blood Cells": "×10³/μL",
+    "Platelets": "×10³/μL",
+    "Total Cholesterol": "mg/dL",
+    "LDL Cholesterol": "mg/dL",
+    "HDL Cholesterol": "mg/dL",
+    "Triglycerides": "mg/dL",
+    "Glucose": "mg/dL",
+    "Creatinine": "mg/dL",
+    "BUN": "mg/dL"
+  },
+  "conversions": {
+    "g/dL_to_g/L": 10,
+    "mg/dL_to_mmol/L": {
+      "Glucose": 0.0555,
+      "Cholesterol": 0.0259,
+      "Creatinine": 88.4
+    }
+  }
+}

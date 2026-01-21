@@ -157,3 +157,4 @@ If you’d like to add a feature, open an issue first to discuss it.
 ## 🧘‍♂️ Fun Fact
 This app reminds you to take care of your health — so you don’t need to remember it yourself.  
 Let your brain rest. Let Sehat do the reminding 😌
+// fixed

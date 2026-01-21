@@ -106,7 +106,7 @@ const BookAppointment = () => {
                     </div>
                 )}
 
-                {err && <p className="text-red-500 text-center font-semibold mt-4">{err}</p>}
+                {err && <p className="text-red-400 text-center font-semibold mt-4">{err}</p>}
             </div>
         </div>
     )
